@@ -40,7 +40,7 @@
 
 - **Now:** Lemonade Payments: transfer, paybill/till, cross border flows (React Native + Next.js)
 - **Before:** 3 years fully remote with a marketplace based in Canada (timezone proof delivery from Nairobi)
-- **Open to:** Software Engineer / Full Stack · across SaaS & product · EU/UK overlap
+- **Open to:** Software Engineer / Full Stack · across SaaS & product
 
 ---
 
