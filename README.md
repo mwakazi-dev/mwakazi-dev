@@ -31,7 +31,7 @@
 ### ⚡ What I do
 
 ```text
-┌─ Software Engineer / Full Stack ────────────────────────────────┐
+┌─ Senior Software Engineer / Full Stack ────────────────────────────────┐
 │  Turn messy requirements into shipped product                   │
 │  Integrations · failure/retry thinking · multi tenant habits    │
 │  Own features end to end · mentor juniors · review AI code      │
