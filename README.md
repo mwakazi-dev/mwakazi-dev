@@ -1,134 +1,61 @@
-<!--
-  Profile README for github.com/mwakazi-dev
-  Repo must be named: mwakazi-dev/mwakazi-dev
--->
+<p align="center">
+  <img src="banner.svg" alt="Johnson Mwakazi, Senior Software Engineer, Nairobi" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/johnson-mwakazi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:johnsonmwakazi08@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-  <!-- Typing headline -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=700&size=28&duration=3200&pause=900&color=0D6E6E&center=true&vCenter=true&width=720&lines=Johnson+Mwakazi;Software+Engineer+%7C+Full+Stack;Web+%C2%B7+Mobile+%C2%B7+Integrations;Nairobi+(UTC%2B3)+%C2%B7+EU%2FUK+remote" alt="Typing headline" />
-  </a>
+### Hi, I'm Johnson
 
-  <p>
-    <strong>I help product &amp; SaaS teams ship what customers actually use</strong><br/>
-    Web · Mobile · Integrations · end to end ownership
-  </p>
+I build web and mobile products with React, Next.js, React Native and Node.js. I have 6 years of experience, including 3 years working remotely with a Canada-based team.
 
-  <p>
-    <a href="mailto:johnsonmwakazi08@gmail.com"><img src="https://img.shields.io/badge/Email-johnsonmwakazi08%40gmail.com-0d6e6e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://www.linkedin.com/in/johnson-mwakazi/"><img src="https://img.shields.io/badge/LinkedIn-johnson--mwakazi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://pesarecon.com"><img src="https://img.shields.io/badge/PesaRecon-Live-c4a35a?style=for-the-badge&logo=vercel&logoColor=white" alt="PesaRecon" /></a>
-    <a href="https://seloops.com"><img src="https://img.shields.io/badge/Seloops-Live-1a9a8a?style=for-the-badge&logo=openai&logoColor=white" alt="Seloops" /></a>
-  </p>
+**Open to remote or contract roles, available immediately.** EU and UK friendly hours (UTC+3).
 
-  <img src="https://komarev.com/ghpvc/?username=mwakazi-dev&style=flat-square&color=0d6e6e" alt="Profile views" />
+### Highlights
 
-</div>
+- **Payments:** owned transfer, paybill/till, cross-border and request-money flows at Lemonade Payments, in an app with KES 200M+ in volume across 6 African markets.
+- **Leadership:** led a team of 2 developers, covering planning, design decisions, code review and mentoring.
+- **Performance:** made page loads 40% faster at Powered by People, a wholesale marketplace.
 
----
+### Featured projects
 
-### ⚡ What I do
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Lingua**](https://github.com/mwakazi-dev/lingua) | Language-learning app with a live AI voice teacher | Expo, React Native, Stream, OpenAI Realtime, Python |
+| [**PesaRecon**](https://pesarecon.com) | Matches M-Pesa Till and Paybill statements to sales records | Next.js, TypeScript, Supabase |
+| [**Seloops**](https://seloops.com) | Email follow-up sequences with an AI writer and a unified reply inbox | Next.js, Supabase |
 
-```text
-┌─ Senior Software Engineer / Full Stack ────────────────────────────────┐
-│  Turn messy requirements into shipped product                   │
-│  Integrations · failure/retry thinking · multi tenant habits    │
-│  Own features end to end · mentor juniors · review AI code      │
-└─────────────────────────────────────────────────────────────────┘
-```
+### Tech I work with
 
-- **Now:** Lemonade Payments: transfer, paybill/till, cross border flows (React Native + Next.js)
-- **Before:** 3 years fully remote with a marketplace based in Canada (timezone proof delivery from Nairobi)
-- **Open to:** Software Engineer / Full Stack · across SaaS & product
+**Web and mobile**
 
----
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### 🛠 Stack I ship with
+**Backend and data**
 
-<div align="center">
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=20232A)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+**Testing and delivery**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-</div>
+### How I work
 
----
-
-### 🚀 Featured builds
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://pesarecon.com">PesaRecon</a> · Live</h3>
-      <p>Reconciliation product for Kenyan SMEs. Matches M-Pesa statements to books. Solo end to end product ownership.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/Solo_build-0d6e6e?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://seloops.com">Seloops</a> · Live</h3>
-      <p>AI powered sales follow up automation (email / WhatsApp). Solo end to end product loop, not just UI.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs" />
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/LLM-1a9a8a?style=flat-square" />
-        <img src="https://img.shields.io/badge/Solo_build-c4a35a?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub pulse
-
-<div align="center">
-  <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mwakazi-dev&theme=tokyonight" alt="GitHub stats" />
-  <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mwakazi-dev&theme=tokyonight" alt="Repos per language" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="400" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mwakazi-dev&theme=tokyonight&utcOffset=3" alt="Productive time UTC+3" />
-  <img src="https://streak-stats.demolab.com?user=mwakazi-dev&theme=tokyonight&hide_border=true&ring=0d6e6e&fire=2dd4bf&currStreakLabel=2dd4bf&background=0d1117" alt="GitHub streak" />
-</div>
-
----
-
-### 🌍 Remote fit
-
-| | |
-|---|---|
-| **Base** | Nairobi, Kenya · UTC+3 |
-| **Overlap** | Strong EU / UK business hours |
-| **Proof** | 3 years remote with a Canada based company |
-| **Open to** | Full time remote or contract · Worldwide · cross industry |
-
----
-
-<div align="center">
-
-  ⭐️ From [mwakazi-dev](https://github.com/mwakazi-dev) · Let’s ship something customers actually use
-
-  <a href="https://www.linkedin.com/in/johnson-mwakazi/">LinkedIn</a> ·
-  <a href="mailto:johnsonmwakazi08@gmail.com">Email</a> ·
-  <a href="https://pesarecon.com">PesaRecon</a> ·
-  <a href="https://github.com/mwakazi-dev">GitHub</a>
-
-</div>
+I use AI-assisted development, orchestrating multi-agent workflows with Claude Code, Codex and Cursor, and I review what they produce before it ships.
