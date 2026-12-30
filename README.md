@@ -1,20 +1,11 @@
 <p align="center">
-  <img src="banner.svg" alt="Johnson Mwakazi, Senior Software Engineer, Nairobi" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/johnson-mwakazi/">  <img
+    <img
     src="./banner.png"
     alt="Johnson Mwakazi - Senior Software Engineer"
     width="100%"
-  /></a>
-  <a href="mailto:johnsonmwakazi08@gmail.com">  
-    <img
-     src="./banner.png"
-    alt="Johnson Mwakazi - Senior Software Engineer"
-    width="100%"
-  /></a>
+  />
 </p>
+
 
 ### Hi, I'm Johnson
 
