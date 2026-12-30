@@ -3,8 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/johnson-mwakazi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:johnsonmwakazi08@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/johnson-mwakazi/">  <img
+    src="./banner.png"
+    alt="Johnson Mwakazi - Senior Software Engineer"
+    width="100%"
+  /></a>
+  <a href="mailto:johnsonmwakazi08@gmail.com">  
+    <img
+     src="./banner.png"
+    alt="Johnson Mwakazi - Senior Software Engineer"
+    width="100%"
+  /></a>
 </p>
 
 ### Hi, I'm Johnson
